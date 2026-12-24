@@ -1,6 +1,6 @@
 # Luna Rossa Plugins für Windows und FL Studio
 
-**[Alle 19 Plugins herunterladen (ZIP, 86 MB)](https://github.com/dorian99-oss/Luna-Rossa-Windows/raw/main/Luna-Rossa-Windows.zip)**
+**[Alle 19 Plugins herunterladen (ZIP, 86 MB)](https://raw.githubusercontent.com/dorian99-oss/Luna-Rossa-Windows/main/Luna-Rossa-Windows.zip)**
 
 1. ZIP herunterladen und auspacken.
 2. Den Ordner „Luna Rossa“ hierhin kopieren: `C:\Program Files\Common Files\VST3`
