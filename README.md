@@ -1,6 +1,6 @@
 # Luna Rossa Plugins für Windows und FL Studio
 
-**[Alle 20 Plugins herunterladen (ZIP, 62 MB)](https://raw.githubusercontent.com/dorian99-oss/Luna-Rossa-Windows/main/Luna-Rossa-Windows.zip)**
+**[Alle 20 Plugins herunterladen (ZIP, 63 MB)](https://raw.githubusercontent.com/dorian99-oss/Luna-Rossa-Windows/main/Luna-Rossa-Windows-2027-01-01.zip)**
 
 Stand: 1. Januar 2027
 
